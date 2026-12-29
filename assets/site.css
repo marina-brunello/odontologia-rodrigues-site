@@ -280,6 +280,11 @@
   #hero .hero-copy .lede{max-width:34ch;}
   @media (max-width:900px){ #hero .hero-copy{max-width:none;} #hero .hero-copy .lede{max-width:none;} }
 
+  /* atalhos finos sob o hero */
+  .hero-quick{margin-top:var(--space-6);display:flex;flex-wrap:wrap;gap:var(--space-5);padding-top:var(--space-4);border-top:1px solid rgba(169,186,199,.22);}
+  .hero-quick a{font:600 11.5px/1 var(--font-sans);letter-spacing:.14em;text-transform:uppercase;color:#9aa6ac;text-decoration:none;transition:color .15s ease;}
+  .hero-quick a:hover,.hero-quick a:focus-visible{color:#e6eaec;}
+
   /* cards de servico com foto (mesmo tamanho) */
   .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-5);}
   .tile{display:flex;flex-direction:column;text-decoration:none;color:inherit;border:1px solid rgba(18,23,28,.16);border-radius:var(--radius-sm);overflow:hidden;background:rgba(255,255,255,.35);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;}
